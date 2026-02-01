@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "mpOKOfxIlKg=",
+  "success": true,
+  "projectFilePath": "/home/danis/Documents/magang_sindika/project-belajar/HelloRabbitMQ/HelloRabbitMQ.Producer/HelloRabbitMQ.Producer.csproj",
+  "expectedPackageFiles": [
+    "/home/danis/.nuget/packages/rabbitmq.client/7.2.0/rabbitmq.client.7.2.0.nupkg.sha512",
+    "/home/danis/.nuget/packages/system.io.pipelines/8.0.0/system.io.pipelines.8.0.0.nupkg.sha512",
+    "/home/danis/.nuget/packages/system.threading.ratelimiting/8.0.0/system.threading.ratelimiting.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
